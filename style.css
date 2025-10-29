@@ -1,0 +1,175 @@
+@font-face {
+    font-family: 'MinhaFonte';
+    src: url('Rosemartin.otf') format('truetype');
+  }
+
+  *{
+    padding: 0px;
+    font-family: "MinhaFonte", sans-serif;
+    box-sizing: border-box;
+  }
+
+body {
+    margin: 0;
+    font-family: "MinhaFonte", sans-serif;
+    background-color:  #eecd8a; 
+    color: #000000; 
+}
+
+
+header {
+    background-color: #eecd8a; 
+    padding: 20px;
+    text-align: center; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+header h1 {
+    font-family: "MinhaFonte", sans-serif;
+    font-size: 48px;
+    color: #df9f1f; 
+    border: #1c1404 1px solid;
+    border-radius: 28px;
+    width: 20%; 
+    padding: 6px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    margin: 0 10px;
+    text-decoration: none;
+    color: #1c1404; 
+    font-size: 18px;
+}
+
+.banner {
+    background-image: url('https://via.placeholder.com/1200x400'); 
+    margin-bottom: 55px;
+    margin-top: 30px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1c1404; 
+    font-size: 36px;
+    text-align: center;
+}
+
+.services {
+    background-color: #eecd8a; 
+    margin-left: 40px;
+    line-height: 1.1;
+    font-family: "MinhaFonte", sans-serif;
+}
+.services h2{
+    font-family: "MinhaFonte", sans-serif;
+    margin-bottom: 20px;
+}
+
+.services p {
+    font-size: 1.19rem;
+    margin-bottom: 10px;
+    font-family: "MinhaFonte", sans-serif;
+    
+}
+
+.team {
+    background-color: #eecd8a; 
+    display: flex;
+    justify-content: space-around;
+}
+
+.team div {
+    text-align: center;
+    background-color: #c69d49;
+    border-radius: 10px;
+    box-shadow: 2px 2px 9px 3px rgba(0, 0, 0, 0.766);
+}
+
+.team img {
+    width: 300px;
+    height: 300px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.team p {
+    font-family: "MinhaFonte", sans-serif;
+    font-size: 20px;
+    color: #503c32;
+}
+
+.contact {
+    background-color: #eecd8a; 
+    color: #ffffff; 
+}
+
+.contact input, .contact textarea {
+    display: block;
+    width: 45%;
+    margin-bottom: 10px;
+    padding: 5px;
+    border: 1px solid #000000; 
+    margin-left: 40px ;
+    background-color: #e5b659;
+    outline: none;
+    border-radius: 8px;
+    border: none;
+}
+
+.contact input:focus , .contact textarea:focus {
+    background-color: #e3ad41;
+    padding: 6px;
+
+}
+ 
+.contact h2{
+    color: #1c1404 ;
+    font-family: "MinhaFonte", sans-serif;
+}
+
+.contact button {
+    border-radius:8px ;
+    background-color: #df9f1f; 
+    color: #000000;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    margin-left: 40px;
+    margin-bottom: 20px;
+    transition: color 0.5s;
+}
+
+.contact{
+    margin-left: 40px; 
+}
+
+#sendBtn:hover{
+    color: #df9f1f;
+    background-color: #1c1404;
+}
+
+footer {
+    background-color: #df9f1f; 
+    text-align: center;
+    padding: 20px;
+    font-family: "MinhaFonte", sans-serif;
+}
+
+footer a {
+    color: #363636;
+    text-decoration: none;
+    margin: 0 5px;
+}
+
+.time h1{
+    margin-left: 40px;
+    margin-bottom: 40px;
+    font-family: "MinhaFonte", sans-serif;
+}
